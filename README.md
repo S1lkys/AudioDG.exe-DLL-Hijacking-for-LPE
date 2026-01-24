@@ -6,7 +6,9 @@ Includes a reboot-free restart primitive using the undocumented `IPolicyConfig` 
 
 ## Blog Post
 
-For a detailed technical writeup and how to escalate to NT Authority\SYSTEM see: [Abusing Windows Audio for Local Privilege Escalation](https://medium.com/@S.1.l.k.y/abusing-windows-audio-for-local-privilege-escalation-1d59440116cb)
+For a detailed technical writeup and how to escalate to NT AUTHORITY\SYSTEM see:
+
+[Abusing Windows Audio for Local Privilege Escalation](https://medium.com/@S.1.l.k.y/abusing-windows-audio-for-local-privilege-escalation-1d59440116cb)
 
 ## Contents
 
