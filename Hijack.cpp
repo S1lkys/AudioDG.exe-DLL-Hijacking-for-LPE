@@ -1,6 +1,6 @@
 #include <windows.h>
 
-// x86_64-w64-mingw32-g++ -shared -o RtkNNSpeedUp.dll shell.cpp -lws2_32 -static
+// x86_64-w64-mingw32-g++ -shared -o RtkNNSpeedUp.dll Hijack.cpp -lws2_32 -static
 
 BOOL WINAPI DllMain(HANDLE hDll, DWORD dwReason, LPVOID lpReserved)
 {
@@ -17,4 +17,5 @@ BOOL WINAPI DllMain(HANDLE hDll, DWORD dwReason, LPVOID lpReserved)
     }
     return TRUE;
 }
+
 
